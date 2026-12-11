@@ -54,7 +54,7 @@ CS2 is planned as a second part.
 ## Repository structure
 
 ```
-falcons-esports-benchmark/
+falcons-ewc2026-analysis/
 ├── notebooks/
 │   ├── 01_collect_rocket_league.ipynb   # Ballchasing API -> raw CSV
 │   ├── 02_clean_rocket_league.ipynb     # cleaning -> processed CSV
@@ -63,12 +63,14 @@ falcons-esports-benchmark/
 │   ├── raw/rocket_league/
 │   └── processed/rocket_league/
 ├── dashboard/
-│   └── index.html                       # web dashboard (GitHub Pages)
+│   ├── index.html                       # web dashboard (GitHub Pages)
+│   └── Falcons_EWC2026_Dashboard_sarah_rahma.pbix   # Power BI version
 ├── outputs/
 │   ├── data_spec_exports/               # tables the dashboard is built from
 │   └── figures/
 ├── docs/
-│   └── data_spec.md                     # description of every exported table
+│   ├── data_spec.md                     # description of every exported table
+│   └── decision_log.md                  # data collection and cleaning decisions
 ├── src/
 ├── .env.example
 └── requirements.txt
